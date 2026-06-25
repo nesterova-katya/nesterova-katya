@@ -19,9 +19,9 @@ Power BI • SQL • Python (Pandas) • FastBoard • Tableau • Processet •
 
 * [Power BI — «Мониторинг взыскания задолженности»](https://app.powerbi.com/view?r=eyJrIjoiOWUzMThlM2MtZjhmZi00ZTRhLWJjOTctODY2Y2Q2OTQzNjBhIiwidCI6IjY5MDRhYjJkLTlhZjQtNDNlOS05ODlmLTY1Mzg1NWEyODcyYSIsImMiOjEwfQ%3D%3D)
 
-* [Дашборды, выполненные в Power BI на основе тестовых заданий](https://github.com/nesterova-katya/PowerBI_Dashboards-)
+* [Проект ReviewLab для реального заказчика](https://github.com/nesterova-katya/practicum_workshop_projects/tree/main)
 
-* [Проект ReviewLab для реального заказчика](https://github.com/nesterova-katya/practicum_workshop_projects/tree/main) 
+*  [Дашборды, выполненные в Power BI на основе тестовых заданий](https://github.com/nesterova-katya/PowerBI_Dashboards-)
 
 *  [Учебные проекты Яндекс Практикума](https://github.com/nesterova-katya/Practicum_projects)
 

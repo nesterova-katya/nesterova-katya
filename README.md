@@ -1,20 +1,26 @@
-# Привет всем! 👋
+# Привет! 👋
 
-Я **аналитик данных** с опытом разработки в **BI-инструментах (Power BI, Tableau)**.
+Я **BI-аналитик**, который помогает бизнесу находить узкие места в данных и процессах, превращая их в понятные метрики, дашборды и аналитические выводы для принятия решений.
 
-•   Имею большой **инженерный опыт** в нефтяной отрасли, но с большим интересом хотела бы погрузиться в новую сферу.
+Более 10 лет занималась анализом данных и поиском причин отклонений в нефтяной отрасли, что помогает мне быстро погружаться в предметную область и работать с качеством данных.
 
-•   Пишу **SQL-запросы**, использую **оконные функции**, **джойны**. Обрабатываю данные на **Python (Pandas)**, использую библиотеки для **визуализации**.
+•   Победитель отраслевого конкурса BI-дашбордов компании «ВИН СОЛЮШЕНС» (1 место).
 
-•   Владею инструментами: **Excel, Power Bi, Tableau, Python (Pandas, NumPy, Matplotlib, Seaborn), SQL**.
+•   Разработала более 10 дашбордов в Power BI, а также проекты в FastBoard и Processet для анализа продаж, финансовых показателей и бизнес-процессов.
 
-**Мои проекты:**
+•   Имею практический опыт BI-аналитики, продуктовой и процессной аналитики на реальных данных.
+
+**Портфолио:**
+
+* [FastBoard — «Центр управления продажами»](https://demo.fastboard.online/public/cd7b51e9-661d-4f56-9481-a3856f83b760/board/b77a5d85-f879-4173-a51d-e20c0119d99c)
+
+* [Power BI — «Мониторинг взыскания задолженности»](https://app.powerbi.com/view?r=eyJrIjoiOWUzMThlM2MtZjhmZi00ZTRhLWJjOTctODY2Y2Q2OTQzNjBhIiwidCI6IjY5MDRhYjJkLTlhZjQtNDNlOS05ODlmLTY1Mzg1NWEyODcyYSIsImMiOjEwfQ%3D%3D)
 
 * [Дашборды, выполненные в Power BI на основе тестовых заданий](https://github.com/nesterova-katya/PowerBI_Dashboards-)
 
-* [Проекты Мастерской для реальных заказчиков](https://github.com/nesterova-katya/practicum_workshop_projects/tree/main) 
+* [Gроект ReviewLab для реального заказчика](https://github.com/nesterova-katya/practicum_workshop_projects/tree/main) 
 
-*  [Учебные проекты](https://github.com/nesterova-katya/Practicum_projects)
+*  [Учебные проекты Яндекс Практикума](https://github.com/nesterova-katya/Practicum_projects)
 
 **Связаться со мной:**
 

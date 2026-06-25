@@ -18,7 +18,7 @@
 
 * [Дашборды, выполненные в Power BI на основе тестовых заданий](https://github.com/nesterova-katya/PowerBI_Dashboards-)
 
-* [Gроект ReviewLab для реального заказчика](https://github.com/nesterova-katya/practicum_workshop_projects/tree/main) 
+* [Проект ReviewLab для реального заказчика](https://github.com/nesterova-katya/practicum_workshop_projects/tree/main) 
 
 *  [Учебные проекты Яндекс Практикума](https://github.com/nesterova-katya/Practicum_projects)
 

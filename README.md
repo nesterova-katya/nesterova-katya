@@ -19,7 +19,7 @@ Power BI • SQL • Python (Pandas) • FastBoard • Tableau • Processet •
 
 * [Power BI — «Мониторинг взыскания задолженности»](https://app.powerbi.com/view?r=eyJrIjoiOWUzMThlM2MtZjhmZi00ZTRhLWJjOTctODY2Y2Q2OTQzNjBhIiwidCI6IjY5MDRhYjJkLTlhZjQtNDNlOS05ODlmLTY1Mzg1NWEyODcyYSIsImMiOjEwfQ%3D%3D)
   
-* [Интерактивный портал автоматизации лабораторных расчётов и ВЛК (Веб-приложения)](https://nesterova-katya.github.io/lab-tools/)  — Сводный журнал ВЛК 2027 г. (РМГ 76-2014), калькулятор контроля ПГС, отчёт по оценке неопределённости по сероводороду (ГОСТ Р 50802-2021, Типы А и В) и калькулятор неопределённости для рабочих проб (15 методик).
+* [Интерактивный портал автоматизации лабораторных расчётов и ВЛК (Веб-приложения)](https://nesterova-katya.github.io/lab-tools/)  — Сводный журнал ВЛК (РМГ 76-2014), калькулятор контроля ПГС, отчёт по оценке неопределённости по сероводороду (ГОСТ Р 50802-2021, Типы А и В) и калькулятор неопределённости для рабочих проб (15 методик).
 
 * [Проект ReviewLab для реального заказчика](https://github.com/nesterova-katya/practicum_workshop_projects/tree/main)
 

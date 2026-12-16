@@ -11,13 +11,15 @@
 •   **Имею практический опыт BI-аналитики, продуктовой и процессной аналитики на реальных данных.**
 
 ##  Стек
-Power BI • SQL • Python (Pandas) • FastBoard • Tableau • Processet • Power Query • Excel
+Power BI • SQL • Python (Pandas) • FastBoard • Tableau • Processet • Power Query • Excel • HTML/JS (веб-прототипирование)
 
 ## Портфолио:
 
 * [FastBoard — «Центр управления продажами»](https://demo.fastboard.online/public/cd7b51e9-661d-4f56-9481-a3856f83b760/board/b77a5d85-f879-4173-a51d-e20c0119d99c)
 
 * [Power BI — «Мониторинг взыскания задолженности»](https://app.powerbi.com/view?r=eyJrIjoiOWUzMThlM2MtZjhmZi00ZTRhLWJjOTctODY2Y2Q2OTQzNjBhIiwidCI6IjY5MDRhYjJkLTlhZjQtNDNlOS05ODlmLTY1Mzg1NWEyODcyYSIsImMiOjEwfQ%3D%3D)
+  
+* [Интерактивный портал автоматизации лабораторных расчётов и ВЛК (Веб-приложения)](https://github.io) — сводный журнал ВЛК (РМГ 76-2014), калькулятор контроля ПГС и расчёт неопределённости измерений (ГОСТ 34100.3 / GUM) по 15 методикам.
 
 * [Проект ReviewLab для реального заказчика](https://github.com/nesterova-katya/practicum_workshop_projects/tree/main)
 
